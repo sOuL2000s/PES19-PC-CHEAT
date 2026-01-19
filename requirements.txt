@@ -1,0 +1,7 @@
+# --- Runtime Dependencies ---
+# pymem: Required for process attachment and memory read/write operations
+pymem
+
+# --- Packaging/Build Dependencies (Optional, required only for PyInstaller generation) ---
+# pyinstaller: Used to convert the Python script into a standalone Windows executable
+pyinstaller

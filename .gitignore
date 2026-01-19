@@ -1,0 +1,45 @@
+# === Python-specific Files ===
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / Packaging
+.Python/
+build/
+develop-eggs/
+dist/
+*.egg-info/
+*.manifest
+*.spec
+
+# C extensions / PyInstaller
+.cache
+.pylint.d
+
+# Virtual Environment
+.venv/
+venv/
+env/
+# Windows specific:
+*_venv/
+
+# Environment variables
+.env
+.flaskenv
+
+# === PyInstaller specific files ===
+# PyInstaller creates temporary build files and final executables.
+# We ignore the build directory and the distribution directory.
+# The .spec file defines the PyInstaller run, and should generally be kept,
+# but can be ignored if you regenerate it every time.
+# *.spec 
+
+# === Operating System Files ===
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.spec
